@@ -1,3 +1,4 @@
+import os; os.chdir(os.path.dirname(os.path.abspath(__file__)))
 import pandas as pd, streamlit as st
 st.set_page_config(page_title="Zippto Night Owl", layout="wide")
 BANDS={0:'00-04 night',4:'04-06',6:'06-12',12:'12-18',18:'18-22',22:'22-24'}
